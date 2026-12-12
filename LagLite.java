@@ -204,7 +204,7 @@ final class ClearDrop {
             return clearItems && item.getTicksLived() >= minItemAgeTicks;
         }
         if (e instanceof AbstractArrow arrow) { // panah & trident
-            return clearArrows && arrow.isInGround() && arrow.getTicksLived() >= 600;
+            return clearArrows && arrow.isInBlock() && arrow.getTicksLived() >= 600;
         }
         if (e instanceof Fireball || e instanceof ShulkerBullet || e instanceof LlamaSpit) {
             return clearFireballs && e.getTicksLived() >= 600;
