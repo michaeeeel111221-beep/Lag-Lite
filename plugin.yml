@@ -1,0 +1,21 @@
+name: LagLite
+version: '1.0'
+main: id.laglite.LagLite
+api-version: '1.21'
+description: ClearDrop, Hopper Tuning, dan /lagcheck. Tidak menyentuh mob, XP, atau farm.
+commands:
+  cleardrop:
+    description: Atur dan jalankan ClearDrop
+    usage: /cleardrop <now|interval|warnings|reload>
+    permission: laglite.admin
+  lagcheck:
+    description: Lihat TPS server
+    usage: /lagcheck
+    permission: laglite.lagcheck
+permissions:
+  laglite.admin:
+    description: Mengatur ClearDrop
+    default: op
+  laglite.lagcheck:
+    description: Memakai /lagcheck
+    default: op

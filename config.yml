@@ -1,0 +1,44 @@
+# LagLite - config
+# Ubah lalu ketik /cleardrop reload
+
+cleardrop:
+  enabled: true
+
+  # Jarak antar pembersihan, dalam detik (600 = 10 menit)
+  interval-seconds: 600
+
+  # Item yang baru jatuh kurang dari X detik tidak dihapus
+  min-item-age-seconds: 10
+
+  # Pengumuman di chat: sisa detik sebelum pembersihan
+  chat-warnings: [120, 60, 50, 10]
+
+  # Angka besar di layar pemain untuk X detik terakhir (5 = 5,4,3,2,1). 0 = mati
+  screen-countdown-seconds: 5
+
+  # Suara "ding" tiap detik hitung mundur layar
+  sound: true
+
+  # Apa saja yang boleh dihapus. Mob, XP, armor stand, boat, minecart,
+  # item frame, villager, ender pearl, falling block, TNT: TIDAK pernah disentuh.
+  clear:
+    items: true
+    stuck-arrows: true        # panah & trident yang nancep (lebih dari 30 detik)
+    stray-projectiles: true   # fireball, shulker bullet, llama spit nyasar
+    effect-clouds: true       # awan lingering potion
+    stray-fireworks: true     # firework nyasar
+
+  messages:
+    warning: "&e[ClearDrop] Item di tanah dihapus dalam &c{time}&e!"
+    done: "&a[ClearDrop] {count} item/entity dibersihkan."
+    title-subtitle: "&eItem di tanah akan dihapus"
+
+# Membatasi seberapa sering 1 hopper boleh memindahkan item.
+# Default MATI. Nilai 8 = sama dengan Minecraft biasa. Kalau dinaikkan (misal 10-12),
+# hopper jadi lebih lambat dan bisa terasa di farm. Tes dulu.
+hopper-tuning:
+  enabled: false
+  min-ticks-between-transfers: 8
+
+lagcheck:
+  show-mspt: true
